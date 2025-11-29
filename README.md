@@ -1,0 +1,1 @@
+# ShortMessage-Check-SA-MP
